@@ -38,7 +38,5 @@ GEMINI.md
 .env*.local
 .vercel
 next-env.d.ts
-.spectra/
-docs/.vector-search.db*
 
 certificates
