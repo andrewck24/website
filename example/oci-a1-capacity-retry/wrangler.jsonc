@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "oci-a1-retry-example",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": { "ARMED": "false", "MODE": "off" },
+  "durable_objects": {
+    "bindings": [{ "name": "COORDINATOR", "class_name": "A1RetryCoordinator" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["A1RetryCoordinator"] }],
+}
